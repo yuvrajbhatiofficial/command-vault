@@ -1,0 +1,25 @@
+Command Vault - licence
+Copyright (c) 2026 [YOUR NAME OR BRAND]
+
+You bought a licence to use this app. Here's what that means in plain words.
+
+YOU CAN
+- Use it yourself, as many times as you like.
+- Change the code, the name, the colours and the icons.
+- Put it online for yourself, your students, your team or your clients.
+- Use it in a paid product or service you run (for example a course or
+  a team handbook that comes with its own command app), as long as you're
+  not selling the code itself.
+
+YOU CAN'T
+- Resell or give away the source code, on its own or changed, as a template,
+  starter kit or app kit.
+- Share the files you downloaded with people who didn't buy a licence.
+- Say you made the original.
+
+The app comes "as is", with no warranty. The commands are there to help
+you remember, not to decide for you: read a command before you run it,
+above all the ones marked Careful. The seller isn't responsible for lost
+data or any other loss from using it. Back up your own commands.
+
+Questions: [YOUR SUPPORT EMAIL OR LINK]

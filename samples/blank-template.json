@@ -1,0 +1,18 @@
+{
+  "app": "command-vault",
+  "kind": "commands",
+  "version": 1,
+  "commands": [
+    {
+      "title": "Name of the command",
+      "cmd": "your command with a {blank} here",
+      "desc": "Optional note",
+      "cat": "Optional category",
+      "tags": [
+        "optional",
+        "search",
+        "words"
+      ]
+    }
+  ]
+}

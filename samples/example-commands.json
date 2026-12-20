@@ -1,0 +1,28 @@
+{
+  "app": "command-vault",
+  "kind": "commands",
+  "version": 1,
+  "commands": [
+    {
+      "title": "Deploy my app",
+      "cmd": "ssh {user=deploy}@{host} 'cd ~/app && git pull && npm ci && pm2 reload {name=api}'",
+      "desc": "Pull the latest code on the server and reload it with no downtime.",
+      "cat": "My server",
+      "tags": ["deploy", "release", "prod"]
+    },
+    {
+      "title": "Open the production database",
+      "cmd": "ssh -N -L 5433:localhost:5432 {user=deploy}@{host}",
+      "desc": "Then connect your database app to localhost:5433.",
+      "cat": "My server",
+      "tags": ["postgres", "tunnel"]
+    },
+    {
+      "title": "Watch the API logs",
+      "cmd": "pm2 logs {name=api} --lines 200",
+      "desc": "",
+      "cat": "My server",
+      "tags": ["logs"]
+    }
+  ]
+}
